@@ -1,0 +1,25 @@
+# Python caching and bytecodes
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Configuration and Keys
+.env
+
+# Project specific heavy indexing files and local database directories
+data/
+
+# Pytest caching
+.pytest_cache/
+
+# Local diagnostic/test temporary utilities
+print_errors.py
+print_models.py
+run_pytest_debug.py
+pytest_failures.log

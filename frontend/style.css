@@ -1,0 +1,535 @@
+/* ═══════════════════════════════════════════════════
+   VoiceRAG — style.css
+   Dark glassmorphism theme with HSL palette
+═══════════════════════════════════════════════════ */
+
+/* ── Reset + Base ─────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: hsl(230, 20%, 7%);
+  --bg-card: hsl(230, 18%, 11%);
+  --bg-glass: hsla(230, 18%, 14%, 0.7);
+  --border: hsla(230, 30%, 40%, 0.18);
+  --accent: hsl(258, 90%, 68%);
+  --accent2: hsl(180, 85%, 52%);
+  --good: hsl(153, 72%, 50%);
+  --warn: hsl(38, 95%, 60%);
+  --danger: hsl(355, 80%, 60%);
+  --text: hsl(230, 15%, 90%);
+  --muted: hsl(230, 10%, 55%);
+  --radius: 14px;
+  --shadow: 0 8px 32px hsla(0, 0%, 0%, .4);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+/* Animated gradient noise background */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse at 20% 10%, hsla(258, 90%, 28%, .35) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 85%, hsla(180, 85%, 20%, .25) 0%, transparent 50%),
+    var(--bg);
+  pointer-events: none;
+}
+
+/* ── Header ─────────────────────────────────── */
+.header {
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: hsla(230, 20%, 7%, .8);
+}
+
+.header-inner {
+  max-width: 900px;
+  margin: auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-icon {
+  font-size: 1.4rem;
+  color: var(--accent);
+}
+
+.logo-text {
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+
+.logo-tag {
+  font-size: .7rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  background: hsla(258, 90%, 68%, .15);
+  border: 1px solid hsla(258, 90%, 68%, .3);
+  color: var(--accent);
+  padding: 2px 8px;
+  border-radius: 99px;
+}
+
+.header-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: .82rem;
+  color: var(--muted);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot--loading {
+  background: var(--warn);
+  animation: pulse 1.5s infinite;
+}
+
+.dot--online {
+  background: var(--good);
+}
+
+.dot--error {
+  background: var(--danger);
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: .3;
+  }
+}
+
+/* ── Main ───────────────────────────────────── */
+.main {
+  flex: 1;
+  max-width: 720px;
+  margin: auto;
+  width: 100%;
+  padding: 40px 24px 60px;
+}
+
+/* ── Hero ───────────────────────────────────── */
+.hero {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.hero-title {
+  font-size: clamp(2.6rem, 6vw, 4rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  background: linear-gradient(135deg, #fff 30%, var(--accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 8px;
+}
+
+.hero-subtitle {
+  color: var(--muted);
+  font-size: .9rem;
+  margin-bottom: 40px;
+}
+
+/* ── Mic Button ─────────────────────────────── */
+.mic-ring {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  position: relative;
+  transition: box-shadow .3s;
+}
+
+.mic-ring::before,
+.mic-ring::after {
+  content: '';
+  position: absolute;
+  inset: -10px;
+  border-radius: 50%;
+  border: 1.5px solid hsla(258, 90%, 68%, .2);
+  animation: ripple 2.4s linear infinite;
+  pointer-events: none;
+}
+
+.mic-ring::after {
+  animation-delay: 1.2s;
+}
+
+@keyframes ripple {
+  0% {
+    transform: scale(.85);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1.3);
+    opacity: 0;
+  }
+}
+
+.mic-btn {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(145deg, hsl(258, 60%, 25%), hsl(258, 80%, 18%));
+  box-shadow: 0 0 0 3px hsla(258, 90%, 68%, .3), var(--shadow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform .15s, box-shadow .2s, background .2s;
+  color: var(--accent);
+}
+
+.mic-btn:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 0 6px hsla(258, 90%, 68%, .4), var(--shadow);
+}
+
+.mic-btn.recording {
+  background: linear-gradient(145deg, hsl(355, 70%, 28%), hsl(355, 80%, 18%));
+  box-shadow: 0 0 0 6px hsla(355, 80%, 60%, .5), var(--shadow);
+  color: var(--danger);
+  animation: beat .7s infinite alternate;
+}
+
+@keyframes beat {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.08);
+  }
+}
+
+.mic-icon {
+  width: 34px;
+  height: 34px;
+}
+
+.mic-hint {
+  font-size: .8rem;
+  color: var(--muted);
+}
+
+/* ── Text Input ─────────────────────────────── */
+.text-input-wrap {
+  margin-bottom: 40px;
+}
+
+.text-input-row {
+  display: flex;
+  gap: 8px;
+}
+
+.text-input {
+  flex: 1;
+  background: var(--bg-glass);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  color: var(--text);
+  font: inherit;
+  font-size: .95rem;
+  outline: none;
+  backdrop-filter: blur(10px);
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.text-input:focus {
+  border-color: hsla(258, 90%, 68%, .5);
+  box-shadow: 0 0 0 3px hsla(258, 90%, 68%, .12);
+}
+
+.text-input::placeholder {
+  color: var(--muted);
+}
+
+.send-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: linear-gradient(135deg, var(--accent), hsl(258, 80%, 55%));
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform .15s, opacity .2s;
+}
+
+.send-btn:hover {
+  transform: scale(1.06);
+}
+
+.send-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ── Cards ──────────────────────────────────── */
+.card {
+  background: var(--bg-glass);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin-bottom: 16px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: var(--shadow);
+  animation: slideUp .35s ease both;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.card-icon {
+  font-size: 1.05rem;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: .95rem;
+  flex: 1;
+}
+
+.card-subtitle {
+  font-size: .78rem;
+  color: var(--muted);
+}
+
+.card--transcript {
+  border-left: 3px solid hsl(258, 90%, 68%);
+}
+
+.card--answer {
+  border-left: 3px solid var(--accent2);
+}
+
+.card--sources {
+  border-left: 3px solid hsl(38, 95%, 60%);
+}
+
+.card--latency {
+  border-left: 3px solid hsl(153, 72%, 50%);
+}
+
+/* ── Badges ─────────────────────────────────── */
+.badge {
+  font-size: .7rem;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 99px;
+  margin-left: auto;
+}
+
+.badge--stt {
+  background: hsla(258, 90%, 68%, .15);
+  border: 1px solid hsla(258, 90%, 68%, .3);
+  color: var(--accent);
+}
+
+.badge--pass {
+  background: hsla(153, 72%, 50%, .12);
+  border: 1px solid hsla(153, 72%, 50%, .3);
+  color: var(--good);
+}
+
+.badge--fail {
+  background: hsla(355, 80%, 60%, .12);
+  border: 1px solid hsla(355, 80%, 60%, .3);
+  color: var(--danger);
+}
+
+/* ── Transcript & Answer Text ───────────────── */
+.transcript-text {
+  font-style: italic;
+  color: var(--muted);
+  font-size: .95rem;
+  line-height: 1.6;
+}
+
+.answer-text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text);
+  white-space: pre-wrap;
+}
+
+/* ── Sources ─────────────────────────────────── */
+.sources-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.source-item {
+  background: hsla(230, 20%, 7%, .5);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 16px;
+}
+
+.source-meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.source-tag {
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .05em;
+  padding: 2px 7px;
+  border-radius: 99px;
+  background: hsla(258, 90%, 68%, .1);
+  color: var(--accent);
+  border: 1px solid hsla(258, 90%, 68%, .2);
+}
+
+.source-tag--strategy {
+  background: hsla(180, 85%, 52%, .1);
+  color: var(--accent2);
+  border-color: hsla(180, 85%, 52%, .2);
+}
+
+.source-tag--score {
+  background: hsla(38, 95%, 60%, .1);
+  color: var(--warn);
+  border-color: hsla(38, 95%, 60%, .2);
+}
+
+.source-text {
+  font-size: .83rem;
+  line-height: 1.55;
+  color: var(--muted);
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* ── Latency Numbers ─────────────────────────── */
+.latency-numbers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.latency-chip {
+  text-align: center;
+  background: hsla(230, 20%, 7%, .5);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 8px;
+}
+
+.latency-chip__label {
+  font-size: .7rem;
+  color: var(--muted);
+  margin-bottom: 4px;
+  letter-spacing: .04em;
+}
+
+.latency-chip__val {
+  font-size: 1.3rem;
+  font-weight: 700;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.latency-chip__unit {
+  font-size: .68rem;
+  color: var(--muted);
+}
+
+.chart-wrap {
+  height: 90px;
+}
+
+/* ── Footer ─────────────────────────────────── */
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: .78rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}
+
+.tag {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* ── Responsive ──────────────────────────────── */
+@media (max-width: 520px) {
+  .main {
+    padding: 28px 16px 48px;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+}

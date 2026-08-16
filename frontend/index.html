@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoiceRAG — MSMARCO-XI Q&A</title>
+  <meta name="description"
+    content="Voice-enabled Retrieval-Augmented Generation over the MSMARCO-XI dataset. Ask a question verbally and get a grounded, sourced answer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">VoiceRAG</span>
+        <span class="logo-tag">MSMARCO-XI</span>
+      </div>
+      <div class="header-status" id="statusDot">
+        <span class="dot dot--loading"></span>
+        <span id="statusText">Connecting…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero + Mic -->
+    <section class="hero">
+      <h1 class="hero-title">Ask anything.</h1>
+      <p class="hero-subtitle">Powered by Sarvam STT · FAISS · Gemini</p>
+
+      <div class="mic-ring" id="micRing">
+        <button class="mic-btn" id="micBtn" onclick="console.log('Mic button DOM click received'); toggleRecording()"
+          aria-label="Hold to speak">
+          <svg class="mic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="9" y="2" width="6" height="12" rx="3" />
+            <path d="M5 10a7 7 0 0 0 14 0M12 19v3M9 22h6" />
+          </svg>
+        </button>
+      </div>
+      <p class="mic-hint" id="micHint">Click to speak your question</p>
+    </section>
+
+    <!-- Text fallback -->
+    <section class="text-input-wrap">
+      <div class="text-input-row">
+        <input type="text" id="textInput" class="text-input" placeholder="…or type your question here"
+          maxlength="500" />
+        <button class="send-btn" id="sendBtn" aria-label="Send">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="22" y1="2" x2="11" y2="13" />
+            <polygon points="22 2 15 22 11 13 2 9 22 2" />
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="results" id="results" aria-live="polite">
+      <!-- Transcript -->
+      <div class="card card--transcript" id="transcriptCard" style="display:none">
+        <div class="card-header">
+          <span class="card-icon">🎙</span>
+          <span class="card-title">Transcript</span>
+          <span class="badge badge--stt" id="sttBadge"></span>
+        </div>
+        <p class="transcript-text" id="transcriptText"></p>
+      </div>
+
+      <!-- Answer -->
+      <div class="card card--answer" id="answerCard" style="display:none">
+        <div class="card-header">
+          <span class="card-icon">✦</span>
+          <span class="card-title">Answer</span>
+          <span class="badge" id="guardrailBadge"></span>
+        </div>
+        <p class="answer-text" id="answerText"></p>
+      </div>
+
+      <!-- Sources -->
+      <div class="card card--sources" id="sourcesCard" style="display:none">
+        <div class="card-header">
+          <span class="card-icon">📄</span>
+          <span class="card-title">Retrieved Context</span>
+          <span class="card-subtitle" id="sourcesSubtitle"></span>
+        </div>
+        <ul class="sources-list" id="sourcesList"></ul>
+      </div>
+
+      <!-- Latency Dashboard -->
+      <div class="card card--latency" id="latencyCard" style="display:none">
+        <div class="card-header">
+          <span class="card-icon">⚡</span>
+          <span class="card-title">Latency Breakdown</span>
+        </div>
+        <div class="latency-numbers" id="latencyNumbers"></div>
+        <div class="chart-wrap">
+          <canvas id="latencyChart" width="400" height="100"></canvas>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>HH Goa 2026 · Task 2 · <span class="tag">#RAGInGoa</span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
