@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0a0e12;
+  --color-ink-raised: #10161c;
+  --color-laterite: #c1440e;
+  --color-uv-lime: #c6ff3d;
+  --color-uv-magenta: #ff3dbb;
+  --color-azulejo: #2aa9c2;
+  --color-sand: #ede6d6;
+
+  --font-display: "Unbounded", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-sand);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-ink);
+    color: var(--color-sand);
+    font-family: var(--font-body);
+  }
+  ::selection {
+    background-color: var(--color-uv-lime);
+    color: var(--color-ink);
+  }
+  /* Respect reduced-motion at the OS level for anything not gated in JS */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer utilities {
+  .tile-border {
+    background-image:
+      linear-gradient(var(--color-ink-raised), var(--color-ink-raised)),
+      repeating-linear-gradient(
+        45deg,
+        color-mix(in srgb, var(--color-azulejo) 35%, transparent) 0px,
+        color-mix(in srgb, var(--color-azulejo) 35%, transparent) 2px,
+        transparent 2px,
+        transparent 10px
+      );
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    border: 1px solid transparent;
+  }
+}
