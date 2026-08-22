@@ -13,7 +13,7 @@ ENV/
 .env
 
 # Project specific heavy indexing files and local database directories
-data/
+# data/
 
 # Pytest caching
 .pytest_cache/
