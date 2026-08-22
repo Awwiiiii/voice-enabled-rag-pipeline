@@ -1,0 +1,502 @@
+[
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014857E052B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014871427B10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148715B42D0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014871544640>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014871544C30>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148715AE450>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F97B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9AE0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9E10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA030>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA250>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the speed of light?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014871571150>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148715706B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014857D2E690>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the speed of light?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA030>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What are grounding guardrails?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9E10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9BF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9D00>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F97B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA470>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA690>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA8B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FAAD0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FACF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FAF10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FB130>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014857D2E690>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148715706B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014871571150>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FB130>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FAF10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FACF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FAAD0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA8B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA690>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA470>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the speed of light?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F97B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9D00>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9BF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9E10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA030>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FB350>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014871571150>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148715706B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014857D2E690>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FB350>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA030>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9E10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9BF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9D00>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F97B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA470>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What are grounding guardrails?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA690>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the speed of light?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA8B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What are grounding guardrails?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FAAD0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FACF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FAF10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FB130>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA360>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014857D2E250>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014871570050>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148715709E0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FB240>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FB020>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FAE00>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FABE0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA9C0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA7A0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the speed of light?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA580>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What are grounding guardrails?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F99D0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F98C0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9AE0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9F20>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA140>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FB460>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148715709E0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014871571150>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014857D2E250>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FB460>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA140>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9F20>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the speed of light?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F9AE0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F98C0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790F99D0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA580>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA7A0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA9C0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FABE0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FAE00>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FB020>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FB240>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014857D2E250>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000014871571150>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148715709E0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What are grounding guardrails?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FB240>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FB020>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FAE00>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "What is the capital of France?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FABE0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA9C0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "error": "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /query (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000148790FA7A0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))",
+    "total_ms": 9999
+  }
+]

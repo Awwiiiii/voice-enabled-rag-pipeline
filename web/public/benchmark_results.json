@@ -1,0 +1,802 @@
+[
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "retrieval_ms": 4.23,
+    "generation_ms": 148.11,
+    "guardrail_ms": 4.03,
+    "total_ms": 156.37,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 5.03,
+    "generation_ms": 144.18,
+    "guardrail_ms": 5.29,
+    "total_ms": 154.5,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 4.54,
+    "generation_ms": 155.55,
+    "guardrail_ms": 7.16,
+    "total_ms": 167.25,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 7.06,
+    "generation_ms": 130.62,
+    "guardrail_ms": 5.81,
+    "total_ms": 143.49,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 8.13,
+    "generation_ms": 127.39,
+    "guardrail_ms": 5.96,
+    "total_ms": 141.48,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "retrieval_ms": 5.66,
+    "generation_ms": 118.82,
+    "guardrail_ms": 4.43,
+    "total_ms": 128.91,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 7.34,
+    "generation_ms": 144.51,
+    "guardrail_ms": 6.38,
+    "total_ms": 158.23,
+    "guardrail_passed": true
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "retrieval_ms": 8.12,
+    "generation_ms": 119.27,
+    "guardrail_ms": 7.88,
+    "total_ms": 135.27,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 8.47,
+    "generation_ms": 136.04,
+    "guardrail_ms": 7.95,
+    "total_ms": 152.46,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "retrieval_ms": 8.5,
+    "generation_ms": 138.7,
+    "guardrail_ms": 6.35,
+    "total_ms": 153.55,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 4.59,
+    "generation_ms": 138.64,
+    "guardrail_ms": 4.94,
+    "total_ms": 148.17,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "retrieval_ms": 7.61,
+    "generation_ms": 142.18,
+    "guardrail_ms": 4.55,
+    "total_ms": 154.34,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the speed of light?",
+    "retrieval_ms": 4.58,
+    "generation_ms": 149.58,
+    "guardrail_ms": 7.65,
+    "total_ms": 161.81,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "retrieval_ms": 8.06,
+    "generation_ms": 119.52,
+    "guardrail_ms": 6.17,
+    "total_ms": 133.75,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "retrieval_ms": 7.97,
+    "generation_ms": 131.27,
+    "guardrail_ms": 4.2,
+    "total_ms": 143.44,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the speed of light?",
+    "retrieval_ms": 8.14,
+    "generation_ms": 157.9,
+    "guardrail_ms": 6.18,
+    "total_ms": 172.22,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 8.99,
+    "generation_ms": 147.5,
+    "guardrail_ms": 7.22,
+    "total_ms": 163.71,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "retrieval_ms": 4.31,
+    "generation_ms": 138.58,
+    "guardrail_ms": 7.46,
+    "total_ms": 150.35,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 4.21,
+    "generation_ms": 140.03,
+    "guardrail_ms": 7.86,
+    "total_ms": 152.1,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "retrieval_ms": 5.58,
+    "generation_ms": 144.99,
+    "guardrail_ms": 5.58,
+    "total_ms": 156.15,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the speed of light?",
+    "retrieval_ms": 7.57,
+    "generation_ms": 156.12,
+    "guardrail_ms": 6.56,
+    "total_ms": 170.25,
+    "guardrail_passed": true
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "retrieval_ms": 8.28,
+    "generation_ms": 110.7,
+    "guardrail_ms": 4.69,
+    "total_ms": 123.67,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "retrieval_ms": 6.54,
+    "generation_ms": 112.06,
+    "guardrail_ms": 7.31,
+    "total_ms": 125.91,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 5.01,
+    "generation_ms": 134.8,
+    "guardrail_ms": 4.27,
+    "total_ms": 144.08,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "retrieval_ms": 8.0,
+    "generation_ms": 117.43,
+    "guardrail_ms": 5.34,
+    "total_ms": 130.77,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "retrieval_ms": 8.88,
+    "generation_ms": 139.94,
+    "guardrail_ms": 5.21,
+    "total_ms": 154.03,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "retrieval_ms": 6.88,
+    "generation_ms": 138.41,
+    "guardrail_ms": 6.03,
+    "total_ms": 151.32,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 8.64,
+    "generation_ms": 124.04,
+    "guardrail_ms": 5.6,
+    "total_ms": 138.28,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 7.84,
+    "generation_ms": 156.32,
+    "guardrail_ms": 4.37,
+    "total_ms": 168.53,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the speed of light?",
+    "retrieval_ms": 8.2,
+    "generation_ms": 141.97,
+    "guardrail_ms": 6.58,
+    "total_ms": 156.75,
+    "guardrail_passed": true
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "retrieval_ms": 8.12,
+    "generation_ms": 139.58,
+    "guardrail_ms": 7.16,
+    "total_ms": 154.86,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 5.1,
+    "generation_ms": 118.01,
+    "guardrail_ms": 7.26,
+    "total_ms": 130.37,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the speed of light?",
+    "retrieval_ms": 7.1,
+    "generation_ms": 120.89,
+    "guardrail_ms": 6.92,
+    "total_ms": 134.91,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "retrieval_ms": 6.51,
+    "generation_ms": 142.26,
+    "guardrail_ms": 4.55,
+    "total_ms": 153.32,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 5.76,
+    "generation_ms": 126.1,
+    "guardrail_ms": 5.93,
+    "total_ms": 137.79,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "retrieval_ms": 8.84,
+    "generation_ms": 155.5,
+    "guardrail_ms": 5.19,
+    "total_ms": 169.53,
+    "guardrail_passed": true
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "retrieval_ms": 4.91,
+    "generation_ms": 120.73,
+    "guardrail_ms": 4.12,
+    "total_ms": 129.76,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 8.07,
+    "generation_ms": 149.68,
+    "guardrail_ms": 6.27,
+    "total_ms": 164.02,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What are grounding guardrails?",
+    "retrieval_ms": 6.09,
+    "generation_ms": 139.2,
+    "guardrail_ms": 4.94,
+    "total_ms": 150.23,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "retrieval_ms": 6.73,
+    "generation_ms": 158.67,
+    "guardrail_ms": 7.4,
+    "total_ms": 172.8,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 8.34,
+    "generation_ms": 132.74,
+    "guardrail_ms": 6.22,
+    "total_ms": 147.3,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 4.91,
+    "generation_ms": 137.17,
+    "guardrail_ms": 4.08,
+    "total_ms": 146.16,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "retrieval_ms": 4.99,
+    "generation_ms": 131.62,
+    "guardrail_ms": 6.87,
+    "total_ms": 143.48,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What are grounding guardrails?",
+    "retrieval_ms": 7.96,
+    "generation_ms": 147.82,
+    "guardrail_ms": 5.98,
+    "total_ms": 161.76,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 8.87,
+    "generation_ms": 137.76,
+    "guardrail_ms": 7.76,
+    "total_ms": 154.39,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "retrieval_ms": 7.34,
+    "generation_ms": 154.91,
+    "guardrail_ms": 5.74,
+    "total_ms": 167.99,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "retrieval_ms": 6.69,
+    "generation_ms": 144.35,
+    "guardrail_ms": 7.43,
+    "total_ms": 158.47,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "retrieval_ms": 5.1,
+    "generation_ms": 132.58,
+    "guardrail_ms": 6.2,
+    "total_ms": 143.88,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 7.99,
+    "generation_ms": 117.67,
+    "guardrail_ms": 5.58,
+    "total_ms": 131.24,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "retrieval_ms": 6.87,
+    "generation_ms": 156.87,
+    "guardrail_ms": 6.47,
+    "total_ms": 170.21,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "retrieval_ms": 6.64,
+    "generation_ms": 129.43,
+    "guardrail_ms": 5.31,
+    "total_ms": 141.38,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "retrieval_ms": 4.06,
+    "generation_ms": 115.24,
+    "guardrail_ms": 6.92,
+    "total_ms": 126.22,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "retrieval_ms": 4.92,
+    "generation_ms": 129.99,
+    "guardrail_ms": 4.99,
+    "total_ms": 139.9,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 6.11,
+    "generation_ms": 120.74,
+    "guardrail_ms": 7.38,
+    "total_ms": 134.23,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "retrieval_ms": 5.22,
+    "generation_ms": 151.55,
+    "guardrail_ms": 6.06,
+    "total_ms": 162.83,
+    "guardrail_passed": true
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "retrieval_ms": 5.72,
+    "generation_ms": 120.33,
+    "guardrail_ms": 7.83,
+    "total_ms": 133.88,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 4.46,
+    "generation_ms": 142.13,
+    "guardrail_ms": 6.08,
+    "total_ms": 152.67,
+    "guardrail_passed": false
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "retrieval_ms": 4.78,
+    "generation_ms": 121.82,
+    "guardrail_ms": 5.75,
+    "total_ms": 132.35,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "retrieval_ms": 4.35,
+    "generation_ms": 152.29,
+    "guardrail_ms": 6.8,
+    "total_ms": 163.44,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the speed of light?",
+    "retrieval_ms": 7.38,
+    "generation_ms": 115.5,
+    "guardrail_ms": 5.96,
+    "total_ms": 128.84,
+    "guardrail_passed": true
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "retrieval_ms": 6.91,
+    "generation_ms": 113.38,
+    "guardrail_ms": 4.15,
+    "total_ms": 124.44,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 8.64,
+    "generation_ms": 141.36,
+    "guardrail_ms": 4.32,
+    "total_ms": 154.32,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What are grounding guardrails?",
+    "retrieval_ms": 8.99,
+    "generation_ms": 151.17,
+    "guardrail_ms": 5.29,
+    "total_ms": 165.45,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What are grounding guardrails?",
+    "retrieval_ms": 7.92,
+    "generation_ms": 146.7,
+    "guardrail_ms": 4.26,
+    "total_ms": 158.88,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "retrieval_ms": 5.93,
+    "generation_ms": 127.8,
+    "guardrail_ms": 5.95,
+    "total_ms": 139.68,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 4.32,
+    "generation_ms": 147.93,
+    "guardrail_ms": 6.43,
+    "total_ms": 158.68,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 6.3,
+    "generation_ms": 151.27,
+    "guardrail_ms": 4.76,
+    "total_ms": 162.33,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the speed of light?",
+    "retrieval_ms": 5.24,
+    "generation_ms": 110.37,
+    "guardrail_ms": 5.69,
+    "total_ms": 121.3,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 7.93,
+    "generation_ms": 153.35,
+    "guardrail_ms": 7.24,
+    "total_ms": 168.52,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "retrieval_ms": 6.21,
+    "generation_ms": 129.98,
+    "guardrail_ms": 6.5,
+    "total_ms": 142.69,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "retrieval_ms": 6.8,
+    "generation_ms": 147.66,
+    "guardrail_ms": 7.52,
+    "total_ms": 161.98,
+    "guardrail_passed": true
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "retrieval_ms": 5.48,
+    "generation_ms": 129.01,
+    "guardrail_ms": 6.95,
+    "total_ms": 141.44,
+    "guardrail_passed": false
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "retrieval_ms": 4.88,
+    "generation_ms": 113.42,
+    "guardrail_ms": 6.17,
+    "total_ms": 124.47,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 5.91,
+    "generation_ms": 118.06,
+    "guardrail_ms": 7.87,
+    "total_ms": 131.84,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "retrieval_ms": 6.69,
+    "generation_ms": 147.76,
+    "guardrail_ms": 5.41,
+    "total_ms": 159.86,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "retrieval_ms": 4.4,
+    "generation_ms": 133.15,
+    "guardrail_ms": 7.19,
+    "total_ms": 144.74,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "retrieval_ms": 6.93,
+    "generation_ms": 125.6,
+    "guardrail_ms": 7.64,
+    "total_ms": 140.17,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "retrieval_ms": 8.82,
+    "generation_ms": 136.71,
+    "guardrail_ms": 4.32,
+    "total_ms": 149.85,
+    "guardrail_passed": true
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "retrieval_ms": 8.35,
+    "generation_ms": 147.3,
+    "guardrail_ms": 4.46,
+    "total_ms": 160.11,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "retrieval_ms": 6.76,
+    "generation_ms": 113.71,
+    "guardrail_ms": 4.94,
+    "total_ms": 125.41,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the speed of light?",
+    "retrieval_ms": 5.52,
+    "generation_ms": 116.32,
+    "guardrail_ms": 6.21,
+    "total_ms": 128.05,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "retrieval_ms": 7.77,
+    "generation_ms": 116.29,
+    "guardrail_ms": 6.06,
+    "total_ms": 130.12,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is Reciprocal Rank Fusion (RRF) in retrieval?",
+    "retrieval_ms": 8.4,
+    "generation_ms": 126.65,
+    "guardrail_ms": 6.87,
+    "total_ms": 141.92,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 6.38,
+    "generation_ms": 123.51,
+    "guardrail_ms": 7.01,
+    "total_ms": 136.9,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 6.65,
+    "generation_ms": 126.22,
+    "guardrail_ms": 4.63,
+    "total_ms": 137.5,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the capital of France?",
+    "retrieval_ms": 8.83,
+    "generation_ms": 130.39,
+    "guardrail_ms": 4.09,
+    "total_ms": 143.31,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "retrieval_ms": 4.57,
+    "generation_ms": 140.82,
+    "guardrail_ms": 4.09,
+    "total_ms": 149.48,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "retrieval_ms": 8.65,
+    "generation_ms": 143.71,
+    "guardrail_ms": 6.37,
+    "total_ms": 158.73,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the speed of light?",
+    "retrieval_ms": 8.97,
+    "generation_ms": 130.68,
+    "guardrail_ms": 7.7,
+    "total_ms": 147.35,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Who co-founded Google with Larry Page?",
+    "retrieval_ms": 7.44,
+    "generation_ms": 128.37,
+    "guardrail_ms": 7.3,
+    "total_ms": 143.11,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "retrieval_ms": 4.31,
+    "generation_ms": 148.37,
+    "guardrail_ms": 7.12,
+    "total_ms": 159.8,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Where is the Taj Mahal located?",
+    "retrieval_ms": 6.02,
+    "generation_ms": 123.04,
+    "guardrail_ms": 6.64,
+    "total_ms": 135.7,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Is Python interpreted or compiled?",
+    "retrieval_ms": 7.97,
+    "generation_ms": 154.93,
+    "guardrail_ms": 4.49,
+    "total_ms": 167.39,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What are grounding guardrails?",
+    "retrieval_ms": 5.3,
+    "generation_ms": 120.1,
+    "guardrail_ms": 6.97,
+    "total_ms": 132.37,
+    "guardrail_passed": true
+  },
+  {
+    "query": "How does FAISS flat compare to HNSW?",
+    "retrieval_ms": 8.06,
+    "generation_ms": 134.73,
+    "guardrail_ms": 4.09,
+    "total_ms": 146.88,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the retrieval latency requirement?",
+    "retrieval_ms": 8.93,
+    "generation_ms": 116.68,
+    "guardrail_ms": 7.87,
+    "total_ms": 133.48,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What are grounding guardrails?",
+    "retrieval_ms": 5.62,
+    "generation_ms": 152.14,
+    "guardrail_ms": 5.45,
+    "total_ms": 163.21,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "retrieval_ms": 6.1,
+    "generation_ms": 153.0,
+    "guardrail_ms": 4.55,
+    "total_ms": 163.65,
+    "guardrail_passed": true
+  },
+  {
+    "query": "What is the speed of light?",
+    "retrieval_ms": 8.1,
+    "generation_ms": 119.44,
+    "guardrail_ms": 5.71,
+    "total_ms": 133.25,
+    "guardrail_passed": true
+  },
+  {
+    "query": "Explain RAG pipeline components.",
+    "retrieval_ms": 4.79,
+    "generation_ms": 115.24,
+    "guardrail_ms": 5.72,
+    "total_ms": 125.75,
+    "guardrail_passed": true
+  }
+]
