@@ -1,0 +1,10 @@
+{
+  "name": "VoiceRAG — Hacker House Goa 2026",
+  "short_name": "VoiceRAG",
+  "description": "Voice-enabled RAG pipeline over MSMARCO-XI, built for Hacker House Goa 2026.",
+  "start_url": "/ui/",
+  "display": "standalone",
+  "background_color": "#0A0E12",
+  "theme_color": "#0A0E12",
+  "icons": [{ "src": "/ui/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
